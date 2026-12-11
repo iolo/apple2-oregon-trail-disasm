@@ -81,6 +81,31 @@ def pack(pixels, recipe):
     return result
 
 
+def smallest_recipe(pixels):
+    """Find the minimum encoded size using the three native packet types."""
+    end = len(pixels)
+    cost = [0] * (end + 1)
+    choice = [None] * end
+    for pos in reversed(range(end)):
+        best = end * 2 + 2
+        for mode, step in ((0, 1), (1, 1), (2, 2)):
+            for count in range(1, min(64, (end - pos) // step) + 1):
+                after = pos + step * count
+                if mode and pixels[after-step:after] != pixels[pos:pos+step]:
+                    break
+                size = 1 + (mode or count) + cost[after]
+                if size < best:
+                    best = size
+                    choice[pos] = ((mode << 6) + count - 1, after)
+        cost[pos] = best
+    result = bytearray()
+    pos = 0
+    while pos < end:
+        control, pos = choice[pos]
+        result.append(control)
+    return result.hex()
+
+
 def extract(directory, data, page):
     directory.mkdir(parents=True, exist_ok=True)
     entries = []

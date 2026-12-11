@@ -91,7 +91,7 @@ def listing(program):
     return '\n'.join(lines) + '\n', pos + 2
 
 
-def assemble(text, origin=0x801):
+def assemble(text, origin=0x801, *, max_body=None):
     result = bytearray()
     previous = -1
     for line in text.splitlines():
@@ -103,6 +103,8 @@ def assemble(text, origin=0x801):
             raise ValueError(f'line {number} is out of sequence')
         previous = number
         body = tokenize(m[2])
+        if max_body is not None and len(body) > max_body:
+            raise ValueError(f'line {number}: {len(body)} tokenized bytes exceeds {max_body}')
         result += struct.pack('<HH', origin + len(result) + len(body) + 5, number)
         result += body + b'\0'
     return result + b'\0\0'

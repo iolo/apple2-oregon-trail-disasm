@@ -1,0 +1,169 @@
+{
+  "glyphs": 2,
+  "bitmap_bytes": 16,
+  "message_bytes": 262,
+  "package_bytes": 383,
+  "files": [
+    {
+      "side": 1,
+      "file": "RIVER.LIB",
+      "pages": [
+        366,
+        365,
+        364,
+        363,
+        362,
+        361,
+        360,
+        359,
+        358,
+        357,
+        356,
+        355,
+        354,
+        353,
+        352,
+        143,
+        159
+      ],
+      "stored_bytes": 4193
+    },
+    {
+      "side": 1,
+      "file": "OREGON1.SEQ",
+      "pages": [
+        206,
+        205,
+        204,
+        203,
+        202,
+        201,
+        200,
+        199,
+        198,
+        197,
+        196,
+        195,
+        194,
+        193,
+        192
+      ],
+      "stored_bytes": 3840
+    },
+    {
+      "side": 1,
+      "file": "MENU",
+      "pages": [
+        409,
+        408,
+        407,
+        406,
+        405,
+        404,
+        403,
+        402,
+        401,
+        400,
+        418,
+        417,
+        416,
+        454,
+        453,
+        452,
+        451,
+        450,
+        449,
+        448,
+        468,
+        467,
+        466,
+        465,
+        464,
+        484,
+        158,
+        304
+      ],
+      "stored_bytes": 6946
+    },
+    {
+      "side": 2,
+      "file": "RIVER.LIB",
+      "pages": [
+        334,
+        333,
+        332,
+        331,
+        330,
+        329,
+        328,
+        327,
+        326,
+        325,
+        324,
+        323,
+        322,
+        321,
+        320,
+        31,
+        30
+      ],
+      "stored_bytes": 4193
+    },
+    {
+      "side": 2,
+      "file": "MENU",
+      "pages": [
+        358,
+        357,
+        356,
+        355,
+        354
+      ],
+      "stored_bytes": 944
+    }
+  ],
+  "placement": {
+    "reclaimed": [
+      {
+        "file": "L2.PCK",
+        "stored_bytes": 3436,
+        "released": [
+          544,
+          151
+        ]
+      },
+      {
+        "file": "COMMON.LIB",
+        "stored_bytes": 1021,
+        "released": [
+          485
+        ]
+      },
+      {
+        "file": "OREGON TRAIL",
+        "stored_bytes": 9690,
+        "released": [
+          304
+        ]
+      },
+      {
+        "file": "L0.PCK",
+        "stored_bytes": 3830,
+        "released": [
+          158
+        ]
+      }
+    ],
+    "file": "KOTEXT",
+    "stored_bytes": 387,
+    "ts_list": 544,
+    "data_pages": [
+      151,
+      485
+    ],
+    "catalog_page": 281,
+    "slot": 2,
+    "free_sectors": 0,
+    "vtoc_changed": false
+  }
+}

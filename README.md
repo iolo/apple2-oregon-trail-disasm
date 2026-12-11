@@ -21,6 +21,12 @@ The output is `build/disks/side1.woz` and `build/disks/side2.woz`. Mount side 1 
 | `make verify` | Build twice in independent source-only directories, walk the reference catalogs and compare 101 files, compare every sector and check the rehearsal. Write `build/validation/audit.json`. |
 | `make replay` | Run the same audit, replay the original, rehearsal and source disks, exercise temporary edits in disposable copies and verify the restored build. |
 
+## Korean edition
+
+Run `make korean` to build the reviewed Korean edition for a 128K Apple IIe. Boot `build/korean/side1.woz` and mount `build/korean/side2.woz` at the Fort Laramie prompt. The original keyboard controls work, including ASCII names and epitaphs. Run `make verify-korean` to check the images and both save formats. [Korean edition and screenshots](localization/README.md)
+
+## Replay
+
 For replay, use a checkout of Apple2TS at commit `889e54b93780db603ded9d3048e6fbe7ebe38492` with its npm dependencies installed. The driver uses its motherboard, CPU, ROM and Disk II implementation directly. It expects the checkout at `../apple2ts` by default. The recorded run used Node 26.15.0 and TypeScript 5.9.3.
 
 ```sh
