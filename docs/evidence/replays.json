@@ -1,0 +1,483 @@
+{
+  "assembled-boot-side2": {
+    "images": [
+      "8ebece408343ba7c23146947c26ced56a3e9d547f7f36d9f096bf473bc6e7940",
+      "c0baa46a1aa4b834513c66fb5d21bd5d9480c3d6bb8189cd38571512cfcffa54"
+    ],
+    "apple2ts": "889e54b93780db603ded9d3048e6fbe7ebe38492",
+    "firstNote": null,
+    "speakerEdges": [],
+    "checkpoints": {
+      "prompt": {
+        "side": 2,
+        "cycles": 1842734,
+        "text_sha256": "1256c1d1aabfced5138a9d86cfcdd4b3523e23500ba65aa5f0b85ae50403dcd1"
+      },
+      "after-space": {
+        "side": 2,
+        "cycles": 3697797,
+        "text_sha256": "1256c1d1aabfced5138a9d86cfcdd4b3523e23500ba65aa5f0b85ae50403dcd1"
+      }
+    }
+  },
+  "edit-hunt": {
+    "images": [
+      "d02c05baabd3088429ea06d7791de809a87ab17a519c61d591438e2abfc1b897",
+      "2cbbcd5149a42687c2a66140c4301ef98e7f4678347074830b1d21cd9d30c37a"
+    ],
+    "apple2ts": "889e54b93780db603ded9d3048e6fbe7ebe38492",
+    "firstNote": {
+      "pitch": 32,
+      "duration": 45,
+      "cycle": 72511126
+    },
+    "speakerEdges": [
+      147,
+      1069,
+      2037,
+      2959,
+      3927,
+      4849
+    ],
+    "checkpoints": {
+      "title": {
+        "side": 1,
+        "cycles": 3933260,
+        "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "hgr": "efc9ed78fdebbddd350c518c68bf72363cdebe30ecc1919dd3da78438b3f892c"
+      },
+      "menu": {
+        "side": 1,
+        "cycles": 17192255,
+        "text_sha256": "8eb0dc03744df6d0b0070cbe73d28d072d8f9b4e247334876d0f553a46f1e5ae",
+        "hgr": "907b211fe69cd9242981d0f689b220924f733afae332c0291abcc04a1685cea4"
+      },
+      "scores": {
+        "side": 1,
+        "cycles": 22310662,
+        "text_sha256": "02845090112d6aad5341cb6594f96781b0d1f6a1ffc3168769f54b0fac103ab2",
+        "hgr": "f28efe253733b0328c7c3f1244d3cca3501b55e25b107ac1e7ee8a7b8d43ebbf"
+      },
+      "store": {
+        "side": 1,
+        "cycles": 39599670,
+        "text_sha256": "9acbea1ea35c98169a30c09b98dfb45a46e087488ed2b97e349ec53b9a81a772",
+        "hgr": "e1d8dbf1e6fb2eb1f9b9e4692b97dd65421605456a1625fc3d8320cb33c8972b"
+      },
+      "departure": {
+        "side": 1,
+        "cycles": 72776929,
+        "text_sha256": "454c8436f4814ff81f6015438ecb5e9407d7c5f5de950c1c73dcd4f73e2fe102",
+        "hgr": "0b4898588baa8324a80cb32540ddc3bfe44b779ad1afe1b1408994e37c62ad82"
+      },
+      "hunt-field": {
+        "side": 1,
+        "cycles": 87025530,
+        "text_sha256": "72752b5016072c0f057ab78f1adc5fd080716c2b6d589e5a53ab9c32b578d77a",
+        "hgr": "b884eab1bc5d657b81e1980a465c8bd6f03bf2307ac956e25afb572ded3196aa"
+      }
+    }
+  },
+  "edit-route": {
+    "images": [
+      "d02c05baabd3088429ea06d7791de809a87ab17a519c61d591438e2abfc1b897",
+      "2cbbcd5149a42687c2a66140c4301ef98e7f4678347074830b1d21cd9d30c37a"
+    ],
+    "apple2ts": "889e54b93780db603ded9d3048e6fbe7ebe38492",
+    "firstNote": {
+      "pitch": 32,
+      "duration": 45,
+      "cycle": 72511126
+    },
+    "speakerEdges": [
+      147,
+      1069,
+      2037,
+      2959,
+      3927,
+      4849
+    ],
+    "checkpoints": {
+      "title": {
+        "side": 1,
+        "cycles": 3933260,
+        "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "hgr": "efc9ed78fdebbddd350c518c68bf72363cdebe30ecc1919dd3da78438b3f892c"
+      },
+      "menu": {
+        "side": 1,
+        "cycles": 17192255,
+        "text_sha256": "8eb0dc03744df6d0b0070cbe73d28d072d8f9b4e247334876d0f553a46f1e5ae",
+        "hgr": "907b211fe69cd9242981d0f689b220924f733afae332c0291abcc04a1685cea4"
+      },
+      "scores": {
+        "side": 1,
+        "cycles": 22310662,
+        "text_sha256": "02845090112d6aad5341cb6594f96781b0d1f6a1ffc3168769f54b0fac103ab2",
+        "hgr": "f28efe253733b0328c7c3f1244d3cca3501b55e25b107ac1e7ee8a7b8d43ebbf"
+      },
+      "store": {
+        "side": 1,
+        "cycles": 39599670,
+        "text_sha256": "9acbea1ea35c98169a30c09b98dfb45a46e087488ed2b97e349ec53b9a81a772",
+        "hgr": "e1d8dbf1e6fb2eb1f9b9e4692b97dd65421605456a1625fc3d8320cb33c8972b"
+      },
+      "departure": {
+        "side": 1,
+        "cycles": 72776929,
+        "text_sha256": "454c8436f4814ff81f6015438ecb5e9407d7c5f5de950c1c73dcd4f73e2fe102",
+        "hgr": "0b4898588baa8324a80cb32540ddc3bfe44b779ad1afe1b1408994e37c62ad82"
+      },
+      "flip": {
+        "side": 1,
+        "cycles": 247151781,
+        "text_sha256": "e003fd7d9128c9777907fde9060ef7b2eccf70ff86305420d1671b057357409c",
+        "hgr": "46bd3c61b776cc7c76660460cf60bc28b8e63e840c94ed9eed7c5b4cff38e6da"
+      },
+      "fort-laramie": {
+        "side": 2,
+        "cycles": 254255328,
+        "text_sha256": "65f7417a5fd105d8befe3ccfbf99f34eebcdd2afc1708b01c1e649e9754d9fa0",
+        "hgr": "8c788f78f36b54d71866786129878607f0ac0dcc45a438501f2e7aa99a060cf0"
+      },
+      "green-river": {
+        "side": 2,
+        "cycles": 345660730,
+        "text_sha256": "ed79fc2de99cb0a1a8c9a50e3273b707ac68371a2aaa5ca8b795c3cd3d96341b",
+        "hgr": "0758a5708996586fcbaf5f674cfdcbb8f31efb3c62722d009733ae17acc0a6da"
+      }
+    },
+    "green_river_text": "14, 1848\n warm\n fair\n 890 pounds\n 35 miles\n 954 miles\n May 15, 1848\n warm\n fair\n 875 pounds\n 25 miles\n 964 miles\n May 16, 1848\n cool\n good\n 860 pounds\n 13 miles\n 976 miles\n May 17, 1848\n warm\n good\n 845 pounds\n 0 miles\n 989 miles\nYou are now at Green River ford.  Would you like to look around? \nN\n \n\nGreen River ford \nMay 17, 1848 \n\nOur party must cross here in order to continue.  The river at this point is currently 407 feet across, and 21.1 feet deep in the middle.\nPress SPACE BAR to continue"
+  },
+  "original-route": {
+    "images": [
+      "3f6d23081f7ab6dd38c9bd33cdeee4bae6550dc6e450939da51ce185427224c6",
+      "d8bd451ba6db81d0d6e0754fbd83e7a799e989f983f5afcdea87bba8d3f3af4e"
+    ],
+    "apple2ts": "889e54b93780db603ded9d3048e6fbe7ebe38492",
+    "firstNote": {
+      "pitch": 27,
+      "duration": 45,
+      "cycle": 71616724
+    },
+    "speakerEdges": [
+      144,
+      1365,
+      2655,
+      3876,
+      5166,
+      6389
+    ],
+    "checkpoints": {
+      "title": {
+        "side": 1,
+        "cycles": 3711412,
+        "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "hgr": "d3b7bedde30922db0abda5504869382e4178b4219c2178a5df27309ac08cb020"
+      },
+      "menu": {
+        "side": 1,
+        "cycles": 16463791,
+        "text_sha256": "8eb0dc03744df6d0b0070cbe73d28d072d8f9b4e247334876d0f553a46f1e5ae",
+        "hgr": "84aa357d40c77ece885b03647c856192718ec3a862283e4a46607164fb8c7149"
+      },
+      "scores": {
+        "side": 1,
+        "cycles": 21833128,
+        "text_sha256": "0cd6809fcb267a6927fe2c5e461c306324b74de1e921ee065ea164b0483cf965",
+        "hgr": "2d13003521838efb0433979a8170434bf2810b46debc4571a4d48811c76caba8"
+      },
+      "store": {
+        "side": 1,
+        "cycles": 39215994,
+        "text_sha256": "9acbea1ea35c98169a30c09b98dfb45a46e087488ed2b97e349ec53b9a81a772",
+        "hgr": "da6f6d1f4bfb0f7f1b3bcc375deac5565d810a63c7f38042209d54328ad37a9b"
+      },
+      "departure": {
+        "side": 1,
+        "cycles": 71882386,
+        "text_sha256": "454c8436f4814ff81f6015438ecb5e9407d7c5f5de950c1c73dcd4f73e2fe102",
+        "hgr": "77c434a581e0e1acf97dfc589c962739ae98d405b1cfc0f6e5e8af3e28764d24"
+      },
+      "flip": {
+        "side": 1,
+        "cycles": 245539194,
+        "text_sha256": "e003fd7d9128c9777907fde9060ef7b2eccf70ff86305420d1671b057357409c",
+        "hgr": "46bd3c61b776cc7c76660460cf60bc28b8e63e840c94ed9eed7c5b4cff38e6da"
+      },
+      "fort-laramie": {
+        "side": 2,
+        "cycles": 252490714,
+        "text_sha256": "65f7417a5fd105d8befe3ccfbf99f34eebcdd2afc1708b01c1e649e9754d9fa0",
+        "hgr": "ae965035b1e1f05c6afec08dc112bd75b4c2cadd2a47c57795c35fd78e0e92bc"
+      },
+      "green-river": {
+        "side": 2,
+        "cycles": 344011826,
+        "text_sha256": "ae5813cad02bd3b0d70117437cd52e0fd49ccfc6ca1c5a53c8b941de5eb075b5",
+        "hgr": "b6a5358cc63bdd96c85d4830f6766e159a0d1b438a6b07021dfe5f822dbf2599"
+      }
+    }
+  },
+  "original-side2": {
+    "images": [
+      "3f6d23081f7ab6dd38c9bd33cdeee4bae6550dc6e450939da51ce185427224c6",
+      "d8bd451ba6db81d0d6e0754fbd83e7a799e989f983f5afcdea87bba8d3f3af4e"
+    ],
+    "apple2ts": "889e54b93780db603ded9d3048e6fbe7ebe38492",
+    "firstNote": null,
+    "speakerEdges": [],
+    "checkpoints": {
+      "prompt": {
+        "side": 2,
+        "cycles": 1988873,
+        "text_sha256": "1256c1d1aabfced5138a9d86cfcdd4b3523e23500ba65aa5f0b85ae50403dcd1"
+      },
+      "after-space": {
+        "side": 2,
+        "cycles": 3828352,
+        "text_sha256": "1256c1d1aabfced5138a9d86cfcdd4b3523e23500ba65aa5f0b85ae50403dcd1"
+      }
+    }
+  },
+  "rehearsal-route": {
+    "images": [
+      "8ebece408343ba7c23146947c26ced56a3e9d547f7f36d9f096bf473bc6e7940",
+      "c0baa46a1aa4b834513c66fb5d21bd5d9480c3d6bb8189cd38571512cfcffa54"
+    ],
+    "apple2ts": "889e54b93780db603ded9d3048e6fbe7ebe38492",
+    "firstNote": {
+      "pitch": 27,
+      "duration": 45,
+      "cycle": 72511232
+    },
+    "speakerEdges": [
+      144,
+      1365,
+      2655,
+      3876,
+      5166,
+      6389
+    ],
+    "checkpoints": {
+      "title": {
+        "side": 1,
+        "cycles": 3933260,
+        "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "hgr": "d3b7bedde30922db0abda5504869382e4178b4219c2178a5df27309ac08cb020"
+      },
+      "menu": {
+        "side": 1,
+        "cycles": 17192255,
+        "text_sha256": "8eb0dc03744df6d0b0070cbe73d28d072d8f9b4e247334876d0f553a46f1e5ae",
+        "hgr": "84aa357d40c77ece885b03647c856192718ec3a862283e4a46607164fb8c7149"
+      },
+      "scores": {
+        "side": 1,
+        "cycles": 22312141,
+        "text_sha256": "0cd6809fcb267a6927fe2c5e461c306324b74de1e921ee065ea164b0483cf965",
+        "hgr": "2d13003521838efb0433979a8170434bf2810b46debc4571a4d48811c76caba8"
+      },
+      "store": {
+        "side": 1,
+        "cycles": 39599682,
+        "text_sha256": "9acbea1ea35c98169a30c09b98dfb45a46e087488ed2b97e349ec53b9a81a772",
+        "hgr": "da6f6d1f4bfb0f7f1b3bcc375deac5565d810a63c7f38042209d54328ad37a9b"
+      },
+      "departure": {
+        "side": 1,
+        "cycles": 72776894,
+        "text_sha256": "454c8436f4814ff81f6015438ecb5e9407d7c5f5de950c1c73dcd4f73e2fe102",
+        "hgr": "77c434a581e0e1acf97dfc589c962739ae98d405b1cfc0f6e5e8af3e28764d24"
+      },
+      "flip": {
+        "side": 1,
+        "cycles": 247151926,
+        "text_sha256": "e003fd7d9128c9777907fde9060ef7b2eccf70ff86305420d1671b057357409c",
+        "hgr": "46bd3c61b776cc7c76660460cf60bc28b8e63e840c94ed9eed7c5b4cff38e6da"
+      },
+      "fort-laramie": {
+        "side": 2,
+        "cycles": 254255614,
+        "text_sha256": "65f7417a5fd105d8befe3ccfbf99f34eebcdd2afc1708b01c1e649e9754d9fa0",
+        "hgr": "ae965035b1e1f05c6afec08dc112bd75b4c2cadd2a47c57795c35fd78e0e92bc"
+      },
+      "green-river": {
+        "side": 2,
+        "cycles": 345873530,
+        "text_sha256": "ae5813cad02bd3b0d70117437cd52e0fd49ccfc6ca1c5a53c8b941de5eb075b5",
+        "hgr": "b6a5358cc63bdd96c85d4830f6766e159a0d1b438a6b07021dfe5f822dbf2599"
+      }
+    }
+  },
+  "rehearsal-side2": {
+    "images": [
+      "8ebece408343ba7c23146947c26ced56a3e9d547f7f36d9f096bf473bc6e7940",
+      "c0baa46a1aa4b834513c66fb5d21bd5d9480c3d6bb8189cd38571512cfcffa54"
+    ],
+    "apple2ts": "889e54b93780db603ded9d3048e6fbe7ebe38492",
+    "firstNote": null,
+    "speakerEdges": [],
+    "checkpoints": {
+      "prompt": {
+        "side": 2,
+        "cycles": 1842734,
+        "text_sha256": "1256c1d1aabfced5138a9d86cfcdd4b3523e23500ba65aa5f0b85ae50403dcd1"
+      },
+      "after-space": {
+        "side": 2,
+        "cycles": 3697797,
+        "text_sha256": "1256c1d1aabfced5138a9d86cfcdd4b3523e23500ba65aa5f0b85ae50403dcd1"
+      }
+    }
+  },
+  "source-hunt": {
+    "images": [
+      "8ebece408343ba7c23146947c26ced56a3e9d547f7f36d9f096bf473bc6e7940",
+      "c0baa46a1aa4b834513c66fb5d21bd5d9480c3d6bb8189cd38571512cfcffa54"
+    ],
+    "apple2ts": "889e54b93780db603ded9d3048e6fbe7ebe38492",
+    "firstNote": {
+      "pitch": 27,
+      "duration": 45,
+      "cycle": 72511232
+    },
+    "speakerEdges": [
+      144,
+      1365,
+      2655,
+      3876,
+      5166,
+      6389
+    ],
+    "checkpoints": {
+      "title": {
+        "side": 1,
+        "cycles": 3933260,
+        "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "hgr": "d3b7bedde30922db0abda5504869382e4178b4219c2178a5df27309ac08cb020"
+      },
+      "menu": {
+        "side": 1,
+        "cycles": 17192255,
+        "text_sha256": "8eb0dc03744df6d0b0070cbe73d28d072d8f9b4e247334876d0f553a46f1e5ae",
+        "hgr": "84aa357d40c77ece885b03647c856192718ec3a862283e4a46607164fb8c7149"
+      },
+      "scores": {
+        "side": 1,
+        "cycles": 22312141,
+        "text_sha256": "0cd6809fcb267a6927fe2c5e461c306324b74de1e921ee065ea164b0483cf965",
+        "hgr": "2d13003521838efb0433979a8170434bf2810b46debc4571a4d48811c76caba8"
+      },
+      "store": {
+        "side": 1,
+        "cycles": 39599682,
+        "text_sha256": "9acbea1ea35c98169a30c09b98dfb45a46e087488ed2b97e349ec53b9a81a772",
+        "hgr": "da6f6d1f4bfb0f7f1b3bcc375deac5565d810a63c7f38042209d54328ad37a9b"
+      },
+      "departure": {
+        "side": 1,
+        "cycles": 72776894,
+        "text_sha256": "454c8436f4814ff81f6015438ecb5e9407d7c5f5de950c1c73dcd4f73e2fe102",
+        "hgr": "77c434a581e0e1acf97dfc589c962739ae98d405b1cfc0f6e5e8af3e28764d24"
+      },
+      "hunt-field": {
+        "side": 1,
+        "cycles": 87025683,
+        "text_sha256": "72752b5016072c0f057ab78f1adc5fd080716c2b6d589e5a53ab9c32b578d77a",
+        "hgr": "5b9030121a5e29acd9d16550784ad090cae4d55b966c22abbabb8dfa8c64ddb0"
+      }
+    }
+  },
+  "source-route": {
+    "images": [
+      "8ebece408343ba7c23146947c26ced56a3e9d547f7f36d9f096bf473bc6e7940",
+      "c0baa46a1aa4b834513c66fb5d21bd5d9480c3d6bb8189cd38571512cfcffa54"
+    ],
+    "apple2ts": "889e54b93780db603ded9d3048e6fbe7ebe38492",
+    "firstNote": {
+      "pitch": 27,
+      "duration": 45,
+      "cycle": 72511232
+    },
+    "speakerEdges": [
+      144,
+      1365,
+      2655,
+      3876,
+      5166,
+      6389
+    ],
+    "checkpoints": {
+      "title": {
+        "side": 1,
+        "cycles": 3933260,
+        "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "hgr": "d3b7bedde30922db0abda5504869382e4178b4219c2178a5df27309ac08cb020"
+      },
+      "menu": {
+        "side": 1,
+        "cycles": 17192255,
+        "text_sha256": "8eb0dc03744df6d0b0070cbe73d28d072d8f9b4e247334876d0f553a46f1e5ae",
+        "hgr": "84aa357d40c77ece885b03647c856192718ec3a862283e4a46607164fb8c7149"
+      },
+      "scores": {
+        "side": 1,
+        "cycles": 22312141,
+        "text_sha256": "0cd6809fcb267a6927fe2c5e461c306324b74de1e921ee065ea164b0483cf965",
+        "hgr": "2d13003521838efb0433979a8170434bf2810b46debc4571a4d48811c76caba8"
+      },
+      "store": {
+        "side": 1,
+        "cycles": 39599682,
+        "text_sha256": "9acbea1ea35c98169a30c09b98dfb45a46e087488ed2b97e349ec53b9a81a772",
+        "hgr": "da6f6d1f4bfb0f7f1b3bcc375deac5565d810a63c7f38042209d54328ad37a9b"
+      },
+      "departure": {
+        "side": 1,
+        "cycles": 72776894,
+        "text_sha256": "454c8436f4814ff81f6015438ecb5e9407d7c5f5de950c1c73dcd4f73e2fe102",
+        "hgr": "77c434a581e0e1acf97dfc589c962739ae98d405b1cfc0f6e5e8af3e28764d24"
+      },
+      "flip": {
+        "side": 1,
+        "cycles": 247151926,
+        "text_sha256": "e003fd7d9128c9777907fde9060ef7b2eccf70ff86305420d1671b057357409c",
+        "hgr": "46bd3c61b776cc7c76660460cf60bc28b8e63e840c94ed9eed7c5b4cff38e6da"
+      },
+      "fort-laramie": {
+        "side": 2,
+        "cycles": 254255614,
+        "text_sha256": "65f7417a5fd105d8befe3ccfbf99f34eebcdd2afc1708b01c1e649e9754d9fa0",
+        "hgr": "ae965035b1e1f05c6afec08dc112bd75b4c2cadd2a47c57795c35fd78e0e92bc"
+      },
+      "green-river": {
+        "side": 2,
+        "cycles": 345873530,
+        "text_sha256": "ae5813cad02bd3b0d70117437cd52e0fd49ccfc6ca1c5a53c8b941de5eb075b5",
+        "hgr": "b6a5358cc63bdd96c85d4830f6766e159a0d1b438a6b07021dfe5f822dbf2599"
+      }
+    }
+  },
+  "source-side2": {
+    "images": [
+      "8ebece408343ba7c23146947c26ced56a3e9d547f7f36d9f096bf473bc6e7940",
+      "c0baa46a1aa4b834513c66fb5d21bd5d9480c3d6bb8189cd38571512cfcffa54"
+    ],
+    "apple2ts": "889e54b93780db603ded9d3048e6fbe7ebe38492",
+    "firstNote": null,
+    "speakerEdges": [],
+    "checkpoints": {
+      "prompt": {
+        "side": 2,
+        "cycles": 1842734,
+        "text_sha256": "1256c1d1aabfced5138a9d86cfcdd4b3523e23500ba65aa5f0b85ae50403dcd1"
+      },
+      "after-space": {
+        "side": 2,
+        "cycles": 3697797,
+        "text_sha256": "1256c1d1aabfced5138a9d86cfcdd4b3523e23500ba65aa5f0b85ae50403dcd1"
+      }
+    }
+  }
+}

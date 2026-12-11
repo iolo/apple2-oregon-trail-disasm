@@ -1,0 +1,1698 @@
+{
+  "order": "DOS logical page = 16 * track + logical sector",
+  "structures": [
+    {
+      "kind": "vtoc",
+      "page": 272,
+      "bytes": [
+        [
+          0,
+          "04110f03000000818e80"
+        ],
+        [
+          38,
+          "7f7a"
+        ],
+        [
+          48,
+          "1f01000023100001"
+        ]
+      ]
+    },
+    {
+      "kind": "catalog",
+      "page": 287,
+      "bytes": [],
+      "next": 286,
+      "entries": [
+        {
+          "name": "[OREGON TRAIL SIDE 1    /0414]",
+          "list": 47,
+          "type": 1,
+          "count": 0
+        },
+        {
+          "name": "HELLO",
+          "list": 303,
+          "type": 130,
+          "count": 9
+        },
+        {
+          "name": "OREGON.IMA",
+          "list": 280,
+          "type": 132,
+          "count": 8
+        },
+        {
+          "name": "TOMB.LIB",
+          "list": 335,
+          "type": 130,
+          "count": 6
+        },
+        {
+          "name": "BUY.LIB",
+          "list": 351,
+          "type": 130,
+          "count": 6
+        },
+        {
+          "name": "RIVER.LIB",
+          "list": 367,
+          "type": 130,
+          "count": 18
+        },
+        {
+          "name": "PACE.LIB",
+          "list": 383,
+          "type": 130,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "kind": "catalog",
+      "page": 286,
+      "bytes": [],
+      "next": 285,
+      "entries": [
+        {
+          "name": "RATION.LIB",
+          "list": 399,
+          "type": 130,
+          "count": 4
+        },
+        {
+          "name": "PART.LIB",
+          "list": 415,
+          "type": 130,
+          "count": 4
+        },
+        {
+          "name": "TRADE.LIB",
+          "list": 431,
+          "type": 130,
+          "count": 6
+        },
+        {
+          "name": "MAP.LIB",
+          "list": 447,
+          "type": 130,
+          "count": 2
+        },
+        {
+          "name": "TALK.LIB",
+          "list": 463,
+          "type": 130,
+          "count": 3
+        },
+        {
+          "name": "HUNT.LIB",
+          "list": 479,
+          "type": 130,
+          "count": 5
+        },
+        {
+          "name": "LF.LIB",
+          "list": 495,
+          "type": 130,
+          "count": 5
+        }
+      ]
+    },
+    {
+      "kind": "catalog",
+      "page": 285,
+      "bytes": [],
+      "next": 284,
+      "entries": [
+        {
+          "name": "CROSS.LIB",
+          "list": 511,
+          "type": 130,
+          "count": 4
+        },
+        {
+          "name": "L0.PCK",
+          "list": 527,
+          "type": 132,
+          "count": 17
+        },
+        {
+          "name": "L1.PCK",
+          "list": 543,
+          "type": 132,
+          "count": 22
+        },
+        {
+          "name": "L2.PCK",
+          "list": 559,
+          "type": 132,
+          "count": 17
+        },
+        {
+          "name": "L3.PCK",
+          "list": 271,
+          "type": 132,
+          "count": 18
+        },
+        {
+          "name": "L4.PCK",
+          "list": 255,
+          "type": 132,
+          "count": 17
+        },
+        {
+          "name": "M0.PCK",
+          "list": 239,
+          "type": 132,
+          "count": 14
+        }
+      ]
+    },
+    {
+      "kind": "catalog",
+      "page": 284,
+      "bytes": [],
+      "next": 283,
+      "entries": [
+        {
+          "name": "TS.PCK",
+          "list": 223,
+          "type": 132,
+          "count": 15
+        },
+        {
+          "name": "OREGON1.SEQ",
+          "list": 207,
+          "type": 132,
+          "count": 16
+        },
+        {
+          "name": "HISCORE.SEQ",
+          "list": 191,
+          "type": 4,
+          "count": 3
+        },
+        {
+          "name": "TOMB.SEQ",
+          "list": 175,
+          "type": 4,
+          "count": 2
+        },
+        {
+          "name": "MS0.BIN",
+          "list": 147,
+          "type": 132,
+          "count": 2
+        },
+        {
+          "name": "MS1.BIN",
+          "list": 294,
+          "type": 132,
+          "count": 2
+        },
+        {
+          "name": "MS2.BIN",
+          "list": 319,
+          "type": 132,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "kind": "catalog",
+      "page": 283,
+      "bytes": [],
+      "next": 282,
+      "entries": [
+        {
+          "name": "MS3.BIN",
+          "list": 329,
+          "type": 132,
+          "count": 3
+        },
+        {
+          "name": "MS4.BIN",
+          "list": 345,
+          "type": 132,
+          "count": 2
+        },
+        {
+          "name": "VAR.BIN",
+          "list": 377,
+          "type": 132,
+          "count": 19
+        },
+        {
+          "name": "PT.BIN",
+          "list": 395,
+          "type": 132,
+          "count": 2
+        },
+        {
+          "name": "TS.BIN",
+          "list": 411,
+          "type": 132,
+          "count": 2
+        },
+        {
+          "name": "PRAIRIE.IMA",
+          "list": 425,
+          "type": 132,
+          "count": 7
+        },
+        {
+          "name": "FIRST.IMA",
+          "list": 445,
+          "type": 132,
+          "count": 16
+        }
+      ]
+    },
+    {
+      "kind": "catalog",
+      "page": 282,
+      "bytes": [],
+      "next": 281,
+      "entries": [
+        {
+          "name": "EVENTS.IMA",
+          "list": 460,
+          "type": 132,
+          "count": 6
+        },
+        {
+          "name": "RIVER.IMA",
+          "list": 474,
+          "type": 132,
+          "count": 6
+        },
+        {
+          "name": "COMMON.LIB",
+          "list": 490,
+          "type": 130,
+          "count": 6
+        },
+        {
+          "name": "MECC$$DISK",
+          "list": 507,
+          "type": 132,
+          "count": 2
+        },
+        {
+          "name": "OREGON TRAIL",
+          "list": 225,
+          "type": 130,
+          "count": 40
+        },
+        {
+          "name": "BUY SUPPLIES",
+          "list": 326,
+          "type": 130,
+          "count": 24
+        },
+        {
+          "name": "MENU",
+          "list": 384,
+          "type": 130,
+          "count": 27
+        }
+      ]
+    },
+    {
+      "kind": "catalog",
+      "page": 281,
+      "bytes": [],
+      "next": 280,
+      "entries": [
+        {
+          "name": "MANAGEMENT",
+          "list": 483,
+          "type": 130,
+          "count": 11
+        },
+        {
+          "name": "FLIP.LIB",
+          "list": 498,
+          "type": 130,
+          "count": 3
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  ],
+  "allocations": [
+    {
+      "name": "Slot boot and RWTS",
+      "pages": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "parts": [
+        {
+          "source": "boot/side1.s"
+        },
+        {
+          "source": "native/rwts.s",
+          "offset": 1792
+        },
+        {
+          "source": "disk/track0-tail.bin",
+          "offset": 3886
+        }
+      ]
+    },
+    {
+      "name": "System loader",
+      "pages": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "parts": [
+        {
+          "source": "native/load-system.s"
+        }
+      ]
+    },
+    {
+      "name": "Boot title",
+      "pages": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "parts": [
+        {
+          "source": "native/draw-title.s"
+        },
+        {
+          "source": "assets/boot-title/layout.json",
+          "offset": 547
+        }
+      ],
+      "padding_source": "disk/title-tail.bin"
+    },
+    {
+      "name": "DOS file manager",
+      "pages": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "parts": [
+        {
+          "source": "native/file-manager.s"
+        }
+      ]
+    },
+    {
+      "name": "Resident MECC commands",
+      "pages": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94
+      ],
+      "parts": [
+        {
+          "source": "native/commands.s"
+        }
+      ]
+    },
+    {
+      "name": "Language card",
+      "pages": [
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141
+      ],
+      "parts": [
+        {
+          "source": "assets/hunt-shapes/layout.json"
+        },
+        {
+          "source": "disk/shape-alignment.bin",
+          "offset": 1066
+        },
+        {
+          "source": "assets/scenery-shapes/layout.json",
+          "offset": 1072
+        },
+        {
+          "source": "native/hunt.s",
+          "offset": 4076
+        },
+        {
+          "source": "disk/hunt-tail.bin",
+          "offset": 9815
+        },
+        {
+          "source": "assets/action-shapes/layout.json",
+          "offset": 10112
+        },
+        {
+          "source": "disk/language-card-tail.bin",
+          "offset": 11436
+        }
+      ]
+    },
+    {
+      "name": "HELLO",
+      "list": 303,
+      "pages": [
+        302,
+        301,
+        300,
+        299,
+        298,
+        297,
+        296,
+        295
+      ],
+      "parts": [
+        {
+          "source": "basic/hello.bas"
+        },
+        {
+          "source": "boot/hello-loader.s",
+          "offset": 139
+        }
+      ],
+      "header": "basic",
+      "padding": [
+        [
+          1974,
+          "41"
+        ]
+      ]
+    },
+    {
+      "name": "OREGON.IMA",
+      "list": 280,
+      "pages": [
+        279,
+        278,
+        277,
+        276,
+        275,
+        274,
+        273
+      ],
+      "parts": [
+        {
+          "source": "assets/oregon-ima/layout.json"
+        }
+      ],
+      "header": "binary",
+      "load": 16384
+    },
+    {
+      "name": "TOMB.LIB",
+      "list": 335,
+      "pages": [
+        334,
+        333,
+        332,
+        331,
+        330
+      ],
+      "parts": [
+        {
+          "source": "basic/tomb-lib.bas"
+        }
+      ],
+      "header": "basic",
+      "padding": [
+        [
+          1279,
+          "35"
+        ]
+      ]
+    },
+    {
+      "name": "BUY.LIB",
+      "list": 351,
+      "pages": [
+        350,
+        349,
+        348,
+        347,
+        346
+      ],
+      "parts": [
+        {
+          "source": "basic/buy-lib.bas"
+        }
+      ],
+      "header": "basic",
+      "padding": [
+        [
+          1149,
+          "30"
+        ]
+      ]
+    },
+    {
+      "name": "RIVER.LIB",
+      "list": 367,
+      "pages": [
+        366,
+        365,
+        364,
+        363,
+        362,
+        361,
+        360,
+        359,
+        358,
+        357,
+        356,
+        355,
+        354,
+        353,
+        352,
+        143,
+        159
+      ],
+      "parts": [
+        {
+          "source": "basic/river-lib.bas"
+        }
+      ],
+      "header": "basic",
+      "padding": [
+        [
+          4189,
+          "5a70726f76652c676574206d6f726520696e666f726d6174696f6e2c6869726520616e20496e6469616e20746f2068656c702c74616b652061206665727279206163726f7373200000002865727279206163726f7373222000000018000030"
+        ]
+      ]
+    },
+    {
+      "name": "PACE.LIB",
+      "list": 383,
+      "pages": [
+        382,
+        381,
+        380,
+        379,
+        378
+      ],
+      "parts": [
+        {
+          "source": "basic/pace-lib.bas"
+        }
+      ],
+      "header": "basic",
+      "padding": [
+        [
+          1149,
+          "4f5a59d05a59c8383a92363a935a2c5a59c15a58c9332c5a593ab10000005a5a593ab1000000b4"
+        ]
+      ]
+    },
+    {
+      "name": "RATION.LIB",
+      "list": 399,
+      "pages": [
+        398,
+        397,
+        396
+      ],
+      "parts": [
+        {
+          "source": "basic/ration-lib.bas"
+        }
+      ],
+      "header": "basic",
+      "padding": [
+        [
+          600,
+          "4d22223a5ad0e3285a24293a52d05acae5285a2429c852cac65a3aaf434f2c582c593aba523ab100000052cae5285a2429c852cac65a3aaf434f2c582c593aba523ab10000008e"
+        ]
+      ]
+    },
+    {
+      "name": "PART.LIB",
+      "list": 415,
+      "pages": [
+        414,
+        413,
+        412
+      ],
+      "parts": [
+        {
+          "source": "basic/part-lib.bas"
+        }
+      ],
+      "header": "basic",
+      "padding": [
+        [
+          594,
+          "31"
+        ]
+      ]
+    },
+    {
+      "name": "TRADE.LIB",
+      "list": 431,
+      "pages": [
+        430,
+        429,
+        428,
+        427,
+        426
+      ],
+      "parts": [
+        {
+          "source": "basic/trade-lib.bas"
+        }
+      ],
+      "header": "basic",
+      "trailer": "00",
+      "padding": [
+        [
+          1046,
+          "c9"
+        ]
+      ]
+    },
+    {
+      "name": "MAP.LIB",
+      "list": 447,
+      "pages": [
+        446
+      ],
+      "parts": [
+        {
+          "source": "basic/map-lib.bas"
+        }
+      ],
+      "header": "basic",
+      "padding": [
+        [
+          229,
+          "f6085fc3b034313130303aba434c243ab100000031"
+        ]
+      ]
+    },
+    {
+      "name": "TALK.LIB",
+      "list": 463,
+      "pages": [
+        462,
+        461
+      ],
+      "parts": [
+        {
+          "source": "basic/talk-lib.bas"
+        }
+      ],
+      "header": "basic",
+      "padding": [
+        [
+          276,
+          "ca"
+        ]
+      ]
+    },
+    {
+      "name": "HUNT.LIB",
+      "list": 479,
+      "pages": [
+        478,
+        477,
+        476,
+        475
+      ],
+      "parts": [
+        {
+          "source": "basic/hunt-lib.bas"
+        }
+      ],
+      "header": "basic",
+      "trailer": "5a",
+      "padding": [
+        [
+          945,
+          "29"
+        ]
+      ]
+    },
+    {
+      "name": "LF.LIB",
+      "list": 495,
+      "pages": [
+        494,
+        493,
+        492,
+        491
+      ],
+      "parts": [
+        {
+          "source": "basic/lf-lib.bas"
+        }
+      ],
+      "header": "basic",
+      "padding": [
+        [
+          874,
+          "4d"
+        ]
+      ]
+    },
+    {
+      "name": "CROSS.LIB",
+      "list": 511,
+      "pages": [
+        510,
+        509,
+        508
+      ],
+      "parts": [
+        {
+          "source": "basic/cross-lib.bas"
+        }
+      ],
+      "header": "basic",
+      "padding": [
+        [
+          670,
+          "31"
+        ]
+      ]
+    },
+    {
+      "name": "L0.PCK",
+      "list": 527,
+      "pages": [
+        526,
+        525,
+        524,
+        523,
+        522,
+        521,
+        520,
+        519,
+        518,
+        517,
+        516,
+        515,
+        514,
+        513,
+        512,
+        158
+      ],
+      "parts": [
+        {
+          "source": "assets/l0-pck/layout.json"
+        }
+      ],
+      "header": "binary",
+      "load": 8192,
+      "padding": [
+        [
+          3850,
+          "c4"
+        ]
+      ]
+    },
+    {
+      "name": "L1.PCK",
+      "list": 543,
+      "pages": [
+        542,
+        541,
+        540,
+        539,
+        538,
+        537,
+        536,
+        535,
+        534,
+        533,
+        532,
+        531,
+        530,
+        529,
+        528,
+        157,
+        156,
+        155,
+        154,
+        153,
+        152
+      ],
+      "parts": [
+        {
+          "source": "assets/l1-pck/layout.json"
+        }
+      ],
+      "header": "binary",
+      "load": 8192,
+      "padding": [
+        [
+          5326,
+          "88"
+        ]
+      ]
+    },
+    {
+      "name": "L2.PCK",
+      "list": 559,
+      "pages": [
+        558,
+        557,
+        556,
+        555,
+        554,
+        553,
+        552,
+        551,
+        550,
+        549,
+        548,
+        547,
+        546,
+        545,
+        544,
+        151
+      ],
+      "parts": [
+        {
+          "source": "assets/l2-pck/layout.json"
+        }
+      ],
+      "header": "binary",
+      "load": 8192,
+      "padding": [
+        [
+          3436,
+          "e071456144600400041040100010430001e0fe44ff0a9fe799ffffe699e799e79942ff0498e698e0985f0047d581f7dd44ff01dff744d504fffdffddf74bd511b1ccb3ccb338b3cc802a6e2a2a3b2a8000c042d50880002a6a3b2e3b2a2b6c2a0d0a2a08223b22282e382e08223002430043ff81cfb302ccb3ff82b3cc08bfffb3cfb3ccb3ccb35f0048aa01bbee45ff01bfee43aa41fa04fffbfbeebb4aaa11e699e6794617469980555d555d571580a08a42aa058055755d775d715514575d555d555c755c755c115c76580000071ffffff985e6990886998681e6e1e0e1e65f0048d508d7ddf7dfffdff5dfd744d542ff03dff7ddf74ad51ad4d3ccb34f2e4880806e2b6e2b0000d0d591d4d581802a6e3b6e3b732a276a3a2e2b2a3a6e386e3a200860300000030f0f0c33fcb3bcb3ccb38cc3c0f0f0fcffffbfbfffbfff5f004baa00ab49aa43ff03efbbeabb4aaa18ea9ae699649980805d775d0500a2aa8aa2aaaa8050555d775d7855175d575d775d515c575d11441140504414445140000001f8fe44ff069fe198e699e6995f0055d508fdffffdff7ddd7ddd74ad518ccb3cc323bb380b03b6e0a0000d5d591d5d580802a6a3b6e3b7f2a422a0b3a2e282e08623b220800c0fc42ff01bfcf83b3cc00b35f0055aa05efbfefbbeeba4caa0ae699e61f641fe68015775d420042aa0888aa8080555d775d777f5543550d451544515555000040ff87ffff9f84e69900e65f00c0"
+        ]
+      ]
+    },
+    {
+      "name": "L3.PCK",
+      "list": 271,
+      "pages": [
+        270,
+        269,
+        268,
+        267,
+        266,
+        265,
+        264,
+        263,
+        262,
+        261,
+        260,
+        259,
+        258,
+        257,
+        256,
+        150,
+        149
+      ],
+      "parts": [
+        {
+          "source": "assets/l3-pck/layout.json"
+        }
+      ],
+      "header": "binary",
+      "load": 8192
+    },
+    {
+      "name": "L4.PCK",
+      "list": 255,
+      "pages": [
+        254,
+        253,
+        252,
+        251,
+        250,
+        249,
+        248,
+        247,
+        246,
+        245,
+        244,
+        243,
+        242,
+        241,
+        240,
+        148
+      ],
+      "parts": [
+        {
+          "source": "assets/l4-pck/layout.json"
+        }
+      ],
+      "header": "binary",
+      "load": 8192,
+      "padding": [
+        [
+          3858,
+          "6a"
+        ]
+      ]
+    },
+    {
+      "name": "M0.PCK",
+      "list": 239,
+      "pages": [
+        238,
+        237,
+        236,
+        235,
+        234,
+        233,
+        232,
+        231,
+        230,
+        229,
+        228,
+        227,
+        226
+      ],
+      "parts": [
+        {
+          "source": "assets/m0-pck/layout.json"
+        }
+      ],
+      "header": "binary",
+      "load": 8192,
+      "padding": [
+        [
+          3144,
+          "46"
+        ]
+      ]
+    },
+    {
+      "name": "TS.PCK",
+      "list": 223,
+      "pages": [
+        222,
+        221,
+        220,
+        219,
+        218,
+        217,
+        216,
+        215,
+        214,
+        213,
+        212,
+        211,
+        210,
+        209
+      ],
+      "parts": [
+        {
+          "source": "assets/ts-pck/layout.json"
+        }
+      ],
+      "header": "binary",
+      "load": 8192,
+      "padding": [
+        [
+          3548,
+          "11"
+        ]
+      ]
+    },
+    {
+      "name": "OREGON1.SEQ",
+      "list": 207,
+      "pages": [
+        206,
+        205,
+        204,
+        203,
+        202,
+        201,
+        200,
+        199,
+        198,
+        197,
+        196,
+        195,
+        194,
+        193,
+        192
+      ],
+      "parts": [
+        {
+          "source": "assets/text/oregon1-seq.records.json"
+        }
+      ]
+    },
+    {
+      "name": "HISCORE.SEQ",
+      "list": 191,
+      "pages": [
+        190,
+        189
+      ],
+      "parts": [
+        {
+          "source": "assets/text/hiscore-seq.records.json"
+        }
+      ]
+    },
+    {
+      "name": "TOMB.SEQ",
+      "list": 175,
+      "pages": [
+        174
+      ],
+      "parts": [
+        {
+          "source": "assets/text/tomb-seq.records.json"
+        }
+      ]
+    },
+    {
+      "name": "MS0.BIN",
+      "list": 147,
+      "pages": [
+        146
+      ],
+      "parts": [
+        {
+          "source": "assets/music/ms0-bin.s"
+        }
+      ],
+      "header": "binary",
+      "load": 16385
+    },
+    {
+      "name": "MS1.BIN",
+      "list": 294,
+      "pages": [
+        293
+      ],
+      "parts": [
+        {
+          "source": "assets/music/ms1-bin.s"
+        }
+      ],
+      "header": "binary",
+      "load": 8192,
+      "padding": [
+        [
+          100,
+          "16"
+        ]
+      ]
+    },
+    {
+      "name": "MS2.BIN",
+      "list": 319,
+      "pages": [
+        318
+      ],
+      "parts": [
+        {
+          "source": "assets/music/ms2-bin.s"
+        }
+      ],
+      "header": "binary",
+      "load": 8192
+    },
+    {
+      "name": "MS3.BIN",
+      "list": 329,
+      "pages": [
+        328,
+        327
+      ],
+      "parts": [
+        {
+          "source": "assets/music/ms3-bin.s"
+        }
+      ],
+      "header": "binary",
+      "load": 8192,
+      "padding": [
+        [
+          260,
+          "3700fe"
+        ]
+      ]
+    },
+    {
+      "name": "MS4.BIN",
+      "list": 345,
+      "pages": [
+        344
+      ],
+      "parts": [
+        {
+          "source": "assets/music/ms4-bin.s"
+        }
+      ],
+      "header": "binary",
+      "load": 8192
+    },
+    {
+      "name": "VAR.BIN",
+      "list": 377,
+      "pages": [
+        376,
+        375,
+        374,
+        373,
+        372,
+        371,
+        370,
+        369,
+        368,
+        145,
+        144,
+        173,
+        172,
+        171,
+        170,
+        169,
+        168,
+        167
+      ],
+      "parts": [
+        {
+          "source": "assets/state/trail-state.json",
+          "view": "variables"
+        }
+      ],
+      "header": "binary",
+      "load": 39170
+    },
+    {
+      "name": "PT.BIN",
+      "list": 395,
+      "pages": [
+        394
+      ],
+      "parts": [
+        {
+          "source": "assets/state/trail-state.json",
+          "view": "pointers"
+        }
+      ],
+      "header": "binary",
+      "load": 105,
+      "padding": [
+        [
+          16,
+          "b4"
+        ]
+      ]
+    },
+    {
+      "name": "TS.BIN",
+      "list": 411,
+      "pages": [
+        410
+      ],
+      "parts": [
+        {
+          "source": "assets/music/ts-bin.s"
+        }
+      ],
+      "header": "binary",
+      "load": 8192,
+      "padding": [
+        [
+          62,
+          "39"
+        ]
+      ]
+    },
+    {
+      "name": "PRAIRIE.IMA",
+      "list": 425,
+      "pages": [
+        424,
+        423,
+        422,
+        421,
+        420,
+        419
+      ],
+      "parts": [
+        {
+          "source": "assets/prairie-ima/layout.json"
+        }
+      ],
+      "header": "binary",
+      "load": 16384,
+      "padding": [
+        [
+          1415,
+          "8b8002828aaa459d00815480c00045"
+        ]
+      ]
+    },
+    {
+      "name": "FIRST.IMA",
+      "list": 445,
+      "pages": [
+        444,
+        443,
+        442,
+        441,
+        440,
+        439,
+        438,
+        437,
+        436,
+        435,
+        434,
+        433,
+        432,
+        166,
+        165
+      ],
+      "parts": [
+        {
+          "source": "assets/first-ima/layout.json"
+        }
+      ],
+      "header": "binary",
+      "load": 16384,
+      "padding": [
+        [
+          3601,
+          "bf"
+        ]
+      ]
+    },
+    {
+      "name": "EVENTS.IMA",
+      "list": 460,
+      "pages": [
+        459,
+        458,
+        457,
+        456,
+        455
+      ],
+      "parts": [
+        {
+          "source": "assets/events-ima/layout.json"
+        }
+      ],
+      "header": "binary",
+      "load": 16384,
+      "padding": [
+        [
+          1025,
+          "d581568005a0aaabaa8a824b80c0004b80c00000000517450041404160443041604140460007601806070101616042000738610101070618604200013f40440041404300017f1e430001403f4200070106187860606101420007076160607818060148004101440341014500c00005174500414041604430416041404600076018060701016160430006613901070618604200013f40440041404300007f440001403f42000701061878606061014300066167607818060148004101440341014500c000051747004e404200016078427e427f431f477f4100003f477f414c014f4d477f4200010107421f427f42610079477f5600c0"
+        ]
+      ]
+    },
+    {
+      "name": "RIVER.IMA",
+      "list": 474,
+      "pages": [
+        473,
+        472,
+        471,
+        470,
+        469
+      ],
+      "parts": [
+        {
+          "source": "assets/river-ima/layout.json"
+        }
+      ],
+      "header": "binary",
+      "load": 16384
+    },
+    {
+      "name": "COMMON.LIB",
+      "list": 490,
+      "pages": [
+        489,
+        488,
+        487,
+        486,
+        485
+      ],
+      "parts": [
+        {
+          "source": "basic/common-lib.bas"
+        }
+      ],
+      "header": "basic",
+      "padding": [
+        [
+          1021,
+          "c6d0006f"
+        ]
+      ]
+    },
+    {
+      "name": "MECC$$DISK",
+      "list": 507,
+      "pages": [
+        506
+      ],
+      "parts": [
+        {
+          "source": "assets/state/mecc-disk.s"
+        }
+      ],
+      "header": "binary",
+      "load": 16384,
+      "padding": [
+        [
+          44,
+          "70"
+        ]
+      ]
+    },
+    {
+      "name": "OREGON TRAIL",
+      "list": 225,
+      "pages": [
+        224,
+        208,
+        188,
+        187,
+        186,
+        185,
+        184,
+        183,
+        182,
+        181,
+        180,
+        179,
+        178,
+        177,
+        176,
+        164,
+        163,
+        162,
+        161,
+        160,
+        292,
+        291,
+        290,
+        289,
+        288,
+        317,
+        316,
+        315,
+        314,
+        313,
+        312,
+        311,
+        310,
+        309,
+        308,
+        307,
+        306,
+        305,
+        304
+      ],
+      "parts": [
+        {
+          "source": "basic/oregon-trail.bas"
+        }
+      ],
+      "header": "basic",
+      "padding": [
+        [
+          9690,
+          "d045474f4e20545241494c22c822223ab10000004fc8313a4c31d03430303100382e5c71823a823a4e24d04e24c822223a504e24d0224f7265676f6e20547261696c22c822223a514e24d0224f5245474f4e20545241494c22c822223ab10000003a"
+        ]
+      ]
+    },
+    {
+      "name": "BUY SUPPLIES",
+      "list": 326,
+      "pages": [
+        325,
+        324,
+        323,
+        322,
+        321,
+        320,
+        343,
+        342,
+        341,
+        340,
+        339,
+        338,
+        337,
+        336,
+        393,
+        392,
+        391,
+        390,
+        389,
+        388,
+        387,
+        386,
+        385
+      ],
+      "parts": [
+        {
+          "source": "basic/buy-supplies.bas"
+        }
+      ],
+      "header": "basic",
+      "trailer": "00",
+      "padding": [
+        [
+          5783,
+          "22"
+        ]
+      ]
+    },
+    {
+      "name": "MENU",
+      "list": 384,
+      "pages": [
+        409,
+        408,
+        407,
+        406,
+        405,
+        404,
+        403,
+        402,
+        401,
+        400,
+        418,
+        417,
+        416,
+        454,
+        453,
+        452,
+        451,
+        450,
+        449,
+        448,
+        468,
+        467,
+        466,
+        465,
+        464,
+        484
+      ],
+      "parts": [
+        {
+          "source": "basic/menu.bas"
+        }
+      ],
+      "header": "basic",
+      "trailer": "00"
+    },
+    {
+      "name": "MANAGEMENT",
+      "list": 483,
+      "pages": [
+        482,
+        481,
+        480,
+        505,
+        504,
+        503,
+        502,
+        501,
+        500,
+        499
+      ],
+      "parts": [
+        {
+          "source": "basic/management.bas"
+        }
+      ],
+      "header": "basic",
+      "trailer": "00"
+    },
+    {
+      "name": "FLIP.LIB",
+      "list": 498,
+      "pages": [
+        497,
+        496
+      ],
+      "parts": [
+        {
+          "source": "basic/flip-lib.bas"
+        }
+      ],
+      "header": "basic",
+      "trailer": "00",
+      "padding": [
+        [
+          465,
+          "54"
+        ]
+      ]
+    },
+    {
+      "name": "Reserved sectors outside live files",
+      "pages": [
+        142
+      ],
+      "parts": [
+        {
+          "source": "disk/side1-reserved.bin"
+        }
+      ]
+    }
+  ]
+}

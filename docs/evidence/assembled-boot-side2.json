@@ -1,0 +1,36 @@
+{
+  "mode": "side2",
+  "images": [
+    "8ebece408343ba7c23146947c26ced56a3e9d547f7f36d9f096bf473bc6e7940",
+    "c0baa46a1aa4b834513c66fb5d21bd5d9480c3d6bb8189cd38571512cfcffa54"
+  ],
+  "apple2ts": "889e54b93780db603ded9d3048e6fbe7ebe38492",
+  "machine": "Enhanced Apple IIe, 64 KiB main + 64 KiB auxiliary, slot 6 Disk II, drive 1",
+  "rom": "aab38a03ca8deabbb2f868733148c2efd6f655a59cd9c5d058ef3e0b7aa86a1a",
+  "slot6rom": "de1e3e035878bab43d0af8fe38f5839c527e9548647036598ee6fe7ec74d2a7d",
+  "keys": [
+    [
+      1842734,
+      null,
+      " "
+    ]
+  ],
+  "checkpoints": {
+    "prompt": {
+      "side": 2,
+      "pc": 2126,
+      "cycles": 1842734,
+      "text": "Please insert side 1 of your\n         Oregon Trail diskette.\n\n\n\n\n\n\n\n\n\n\n      Press Space Bar to continue"
+    },
+    "after-space": {
+      "side": 2,
+      "pc": 2126,
+      "cycles": 3697797,
+      "text": "Please insert side 1 of your\n         Oregon Trail diskette.\n\n\n\n\n\n\n\n\n\n\n      Press Space Bar to continue"
+    }
+  },
+  "loads": [],
+  "riverEntries": [],
+  "firstNote": null,
+  "speakerEdges": []
+}

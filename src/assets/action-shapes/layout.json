@@ -1,0 +1,68 @@
+{
+  "slots": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "end": "end",
+  "raw": true,
+  "images": [
+    {
+      "file": "image-01.png"
+    },
+    {
+      "file": "image-02.png"
+    },
+    {
+      "file": "image-03.png"
+    },
+    {
+      "file": "image-04.png"
+    },
+    {
+      "file": "image-05.png"
+    },
+    {
+      "file": "image-06.png"
+    },
+    {
+      "file": "image-07.png"
+    },
+    {
+      "file": "image-08.png"
+    },
+    {
+      "file": "image-09.png"
+    },
+    {
+      "file": "image-10.png"
+    },
+    {
+      "file": "image-11.png"
+    },
+    {
+      "file": "image-12.png"
+    },
+    {
+      "file": "image-13.png"
+    },
+    {
+      "file": "image-14.png"
+    },
+    {
+      "file": "image-15.png"
+    }
+  ]
+}

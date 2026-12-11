@@ -1,0 +1,1975 @@
+{
+  "mode": "route",
+  "images": [
+    "3f6d23081f7ab6dd38c9bd33cdeee4bae6550dc6e450939da51ce185427224c6",
+    "d8bd451ba6db81d0d6e0754fbd83e7a799e989f983f5afcdea87bba8d3f3af4e"
+  ],
+  "apple2ts": "889e54b93780db603ded9d3048e6fbe7ebe38492",
+  "machine": "Enhanced Apple IIe, 64 KiB main + 64 KiB auxiliary, slot 6 Disk II, drive 1",
+  "rom": "aab38a03ca8deabbb2f868733148c2efd6f655a59cd9c5d058ef3e0b7aa86a1a",
+  "slot6rom": "de1e3e035878bab43d0af8fe38f5839c527e9548647036598ee6fe7ec74d2a7d",
+  "keys": [
+    [
+      16463791,
+      1015,
+      "3"
+    ],
+    [
+      16490452,
+      1015,
+      "\r"
+    ],
+    [
+      21833128,
+      30120,
+      "N"
+    ],
+    [
+      21859786,
+      30120,
+      "\r"
+    ],
+    [
+      22766287,
+      1015,
+      "1"
+    ],
+    [
+      24157842,
+      1015,
+      "\r"
+    ],
+    [
+      24960925,
+      4025,
+      "1"
+    ],
+    [
+      24987736,
+      4025,
+      "\r"
+    ],
+    [
+      26344107,
+      500,
+      "J"
+    ],
+    [
+      26370916,
+      500,
+      "o"
+    ],
+    [
+      26397712,
+      500,
+      "\r"
+    ],
+    [
+      27023817,
+      500,
+      "\r"
+    ],
+    [
+      27290004,
+      30120,
+      "Y"
+    ],
+    [
+      27316651,
+      30120,
+      "\r"
+    ],
+    [
+      35443237,
+      6020,
+      "1"
+    ],
+    [
+      35469906,
+      6020,
+      "\r"
+    ],
+    [
+      39215994,
+      30000,
+      " "
+    ],
+    [
+      40049071,
+      30000,
+      " "
+    ],
+    [
+      40744226,
+      30000,
+      " "
+    ],
+    [
+      41164657,
+      30000,
+      " "
+    ],
+    [
+      43201192,
+      252,
+      "1"
+    ],
+    [
+      43243790,
+      254,
+      "\r"
+    ],
+    [
+      43835803,
+      405,
+      "9"
+    ],
+    [
+      43862465,
+      405,
+      "\r"
+    ],
+    [
+      45567736,
+      252,
+      "2"
+    ],
+    [
+      45610305,
+      254,
+      "\r"
+    ],
+    [
+      46485878,
+      510,
+      "2"
+    ],
+    [
+      46512543,
+      510,
+      "0"
+    ],
+    [
+      46539202,
+      510,
+      "0"
+    ],
+    [
+      46565867,
+      510,
+      "0"
+    ],
+    [
+      46592541,
+      510,
+      "\r"
+    ],
+    [
+      48362407,
+      252,
+      "3"
+    ],
+    [
+      48404976,
+      254,
+      "\r"
+    ],
+    [
+      49136952,
+      610,
+      "2"
+    ],
+    [
+      49163617,
+      610,
+      "0"
+    ],
+    [
+      49190276,
+      610,
+      "\r"
+    ],
+    [
+      50941909,
+      252,
+      "5"
+    ],
+    [
+      50984503,
+      254,
+      "\r"
+    ],
+    [
+      51884500,
+      810,
+      "3"
+    ],
+    [
+      51911152,
+      810,
+      "\r"
+    ],
+    [
+      52043794,
+      810,
+      "3"
+    ],
+    [
+      52070615,
+      810,
+      "\r"
+    ],
+    [
+      52206956,
+      810,
+      "3"
+    ],
+    [
+      52233615,
+      810,
+      "\r"
+    ],
+    [
+      54017432,
+      252,
+      " "
+    ],
+    [
+      54636430,
+      30000,
+      " "
+    ],
+    [
+      71882386,
+      955,
+      " "
+    ],
+    [
+      74610707,
+      4060,
+      "1"
+    ],
+    [
+      74637377,
+      4060,
+      "\r"
+    ],
+    [
+      78259495,
+      955,
+      " "
+    ],
+    [
+      86089013,
+      30000,
+      " "
+    ],
+    [
+      99408841,
+      30120,
+      "N"
+    ],
+    [
+      99435505,
+      30120,
+      "\r"
+    ],
+    [
+      104272842,
+      30000,
+      " "
+    ],
+    [
+      105304251,
+      50015,
+      "2"
+    ],
+    [
+      105330919,
+      50015,
+      "\r"
+    ],
+    [
+      120633403,
+      30000,
+      " "
+    ],
+    [
+      124355270,
+      955,
+      " "
+    ],
+    [
+      135694732,
+      30000,
+      " "
+    ],
+    [
+      141502885,
+      30120,
+      "N"
+    ],
+    [
+      141529553,
+      30120,
+      "\r"
+    ],
+    [
+      146213947,
+      30000,
+      " "
+    ],
+    [
+      147152257,
+      50015,
+      "2"
+    ],
+    [
+      147178925,
+      50015,
+      "\r"
+    ],
+    [
+      162305730,
+      30000,
+      " "
+    ],
+    [
+      166518455,
+      955,
+      " "
+    ],
+    [
+      184137726,
+      30000,
+      " "
+    ],
+    [
+      188289485,
+      30120,
+      "N"
+    ],
+    [
+      188316137,
+      30120,
+      "\r"
+    ],
+    [
+      191386789,
+      955,
+      " "
+    ],
+    [
+      199180771,
+      30000,
+      " "
+    ],
+    [
+      225692466,
+      30120,
+      "N"
+    ],
+    [
+      225719122,
+      30120,
+      "\r"
+    ],
+    [
+      228951454,
+      955,
+      " "
+    ],
+    [
+      242122646,
+      30000,
+      " "
+    ],
+    [
+      245539194,
+      30000,
+      " "
+    ],
+    [
+      252490714,
+      30120,
+      "N"
+    ],
+    [
+      252517366,
+      30120,
+      "\r"
+    ],
+    [
+      255673399,
+      955,
+      " "
+    ],
+    [
+      262887617,
+      30000,
+      " "
+    ],
+    [
+      283794719,
+      30000,
+      " "
+    ],
+    [
+      296104816,
+      30120,
+      "N"
+    ],
+    [
+      296131468,
+      30120,
+      "\r"
+    ],
+    [
+      299273814,
+      955,
+      " "
+    ],
+    [
+      307990937,
+      30000,
+      " "
+    ],
+    [
+      321785989,
+      30120,
+      "N"
+    ],
+    [
+      321812645,
+      30120,
+      "\r"
+    ],
+    [
+      324831319,
+      2120,
+      "1"
+    ],
+    [
+      324857979,
+      2120,
+      "\r"
+    ],
+    [
+      325977531,
+      955,
+      " "
+    ],
+    [
+      339376954,
+      30120,
+      "N"
+    ],
+    [
+      339403759,
+      30120,
+      "\r"
+    ]
+  ],
+  "checkpoints": {
+    "title": {
+      "side": 1,
+      "pc": 2663,
+      "cycles": 3711412,
+      "text": "",
+      "hgr": "d3b7bedde30922db0abda5504869382e4178b4219c2178a5df27309ac08cb020",
+      "page": 16384
+    },
+    "menu": {
+      "side": 1,
+      "pc": 25093,
+      "cycles": 16463791,
+      "text": "You may:\n\n  1. Travel the trail\n  2. Learn about the trail\n  3. See the Oregon Top Ten\n  4. Turn sound off\n\nWhat is your choice?",
+      "hgr": "84aa357d40c77ece885b03647c856192718ec3a862283e4a46607164fb8c7149",
+      "page": 16384
+    },
+    "scores": {
+      "side": 1,
+      "pc": 25093,
+      "cycles": 21833128,
+      "text": "You may:\n\n  1. Travel the trail\n  2. Learn about the trail\n  3. See the Oregon Top Ten\n  4. Turn sound off\n\nWhat is your choice? 3\n \nName\nPoints\nRating\n\nStephen Meek\n7650\nTrail guide\nDavid Hastings\n5694\nAdventurer\nAndrew Sublette\n4138\nAdventurer\nCelinda Hines\n2945\nGreenhorn\nEzra Meeker\n2052\nGreenhorn\nWilliam Vaughn\n1401\nGreenhorn\nMary Bartlett\n 937\nGreenhorn\nWilliam Wiggins\n 615\nGreenhorn\nCharles Hopper\n 396\nGreenhorn\nElijah White\n 250\nGreenhorn \n\nWould you like to see how points are earned?",
+      "hgr": "2d13003521838efb0433979a8170434bf2810b46debc4571a4d48811c76caba8",
+      "page": 16384
+    },
+    "store": {
+      "side": 1,
+      "pc": 26609,
+      "cycles": 39215994,
+      "text": "turn) \n1. \n2. \n3. \n4. \n5. \n\nJo\n\nAnna\nJoey\nMary\nSara\nAre these names correct? \nY\nGoing back to 1848...\n \n\nIt is 1848.  Your jumping off place for Oregon is Independence, Missouri.  You must decide which month to leave Independence.\n\n\n   1. March\n   2. April\n   3. May\n   4. June\n   5. July\n   6. Ask for advice\n\n\nWhat is your choice? 1\nBefore leaving Independence, you should buy equipment and supplies.  You have $1600.00 in cash, but you don't have to spend it all now.\nPress SPACE BAR to continue",
+      "hgr": "da6f6d1f4bfb0f7f1b3bcc375deac5565d810a63c7f38042209d54328ad37a9b",
+      "page": 16384
+    },
+    "departure": {
+      "side": 1,
+      "pc": 35632,
+      "cycles": 71882386,
+      "text": "es? 3\n  Matt's General Store\n  Independence, Missouri\n\nMarch 1, 1848\n\n1. Oxen\n $360.00\n2. Food\n $400.00\n3. Clothing\n $200.00\n4. Ammunition\n   $0.00\n5. Spare parts\n  $90.00\nTotal bill: $1050.00\nAmount you have: $1600.00\nPress SPACE BAR to leave store\n Which item would you like to buy?  \n\n Well then, you're ready to start.  Good luck!  You have a long and difficult journey ahead of you.\nPress SPACE BAR to continue  Now loading the wagon...\nIndependence \nMarch 1, 1848 \nPress SPACE BAR to continue",
+      "hgr": "77c434a581e0e1acf97dfc589c962739ae98d405b1cfc0f6e5e8af3e28764d24",
+      "page": 16384
+    },
+    "flip": {
+      "side": 1,
+      "pc": 26609,
+      "cycles": 245539194,
+      "text": "74 miles\n April 8, 1848\n warm\n good\n 1430 pounds\n 46 miles\n 594 miles\n April 9, 1848\n warm\n good\n 1415 pounds\n 26 miles\n 614 miles\n April 10, 1848\n very rainy\n good\n 1400 pounds\n 6 miles\n 634 miles\nWrong trail.  Lose 1 day. \n April 11, 1848\n rainy\n good\n 1385 pounds\nPress RETURN to size up the situation \nPress SPACE BAR to continue   April 12, 1848\n cool\n good\n 1370 pounds\n 0 miles\n 640 miles\nTo continue on your journey to Oregon, please flip the diskette to side 2.\nPress SPACE BAR to continue",
+      "hgr": "46bd3c61b776cc7c76660460cf60bc28b8e63e840c94ed9eed7c5b4cff38e6da",
+      "page": 16384
+    },
+    "fort-laramie": {
+      "side": 2,
+      "pc": 25093,
+      "cycles": 252490714,
+      "text": "4 miles\n April 9, 1848\n warm\n good\n 1415 pounds\n 26 miles\n 614 miles\n April 10, 1848\n very rainy\n good\n 1400 pounds\n 6 miles\n 634 miles\nWrong trail.  Lose 1 day. \n April 11, 1848\n rainy\n good\n 1385 pounds\nPress RETURN to size up the situation \nPress SPACE BAR to continue   April 12, 1848\n cool\n good\n 1370 pounds\n 0 miles\n 640 miles\nTo continue on your journey to Oregon, please flip the diskette to side 2.\nPress SPACE BAR to continue  You are now at Fort Laramie.  Would you like to look around?",
+      "hgr": "ae965035b1e1f05c6afec08dc112bd75b4c2cadd2a47c57795c35fd78e0e92bc",
+      "page": 16384
+    },
+    "green-river": {
+      "side": 2,
+      "pc": 26609,
+      "cycles": 344011826,
+      "text": "8\n warm\n fair\n 890 pounds\n 35 miles\n 954 miles\n May 15, 1848\n warm\n fair\n 875 pounds\n 25 miles\n 964 miles\n May 16, 1848\n cool\n good\n 860 pounds\n 13 miles\n 976 miles\n May 17, 1848\n warm\n good\n 845 pounds\n 0 miles\n 989 miles\nYou are now at Green River crossing.  Would you like to look around? \nN\n \n\nGreen River crossing \nMay 17, 1848 \n\nYou must cross the river in order to continue.  The river at this point is currently 407 feet across, and 21.1 feet deep in the middle.\nPress SPACE BAR to continue",
+      "hgr": "b6a5358cc63bdd96c85d4830f6766e159a0d1b438a6b07021dfe5f822dbf2599",
+      "page": 16384
+    }
+  },
+  "loads": [
+    {
+      "side": 1,
+      "line": 100,
+      "file": "COMMON.LIB",
+      "target": 8600,
+      "pc": 31798
+    },
+    {
+      "side": 1,
+      "line": 100,
+      "file": "COMMON.LIB",
+      "target": 8600,
+      "pc": 32052
+    },
+    {
+      "side": 1,
+      "line": 110,
+      "file": "FIRST.IMA",
+      "target": 49152,
+      "pc": 31798
+    },
+    {
+      "side": 1,
+      "line": 110,
+      "file": "FIRST.IMA",
+      "target": 49152,
+      "pc": 32052
+    },
+    {
+      "side": 1,
+      "line": 110,
+      "file": "OREGON.IMA",
+      "target": 37380,
+      "pc": 31798
+    },
+    {
+      "side": 1,
+      "line": 110,
+      "file": "OREGON.IMA",
+      "target": 37380,
+      "pc": 32052
+    },
+    {
+      "side": 1,
+      "line": 9000,
+      "file": "L0.PCK",
+      "target": 0,
+      "pc": 32052
+    },
+    {
+      "side": 1,
+      "line": 9000,
+      "file": "BUY SUPPLIES",
+      "target": 0,
+      "pc": 31798
+    },
+    {
+      "side": 1,
+      "line": 9000,
+      "file": "BUY SUPPLIES",
+      "target": 0,
+      "pc": 32052
+    },
+    {
+      "side": 1,
+      "line": 100,
+      "file": "COMMON.LIB",
+      "target": 7827,
+      "pc": 31798
+    },
+    {
+      "side": 1,
+      "line": 100,
+      "file": "COMMON.LIB",
+      "target": 7827,
+      "pc": 32052
+    },
+    {
+      "side": 1,
+      "line": 1005,
+      "file": "L0.PCK",
+      "target": 0,
+      "pc": 32052
+    },
+    {
+      "side": 1,
+      "line": 5020,
+      "file": "L0.PCK",
+      "target": 0,
+      "pc": 32052
+    },
+    {
+      "side": 1,
+      "line": 5020,
+      "file": "EVENTS.IMA",
+      "target": 52200,
+      "pc": 31798
+    },
+    {
+      "side": 1,
+      "line": 5020,
+      "file": "EVENTS.IMA",
+      "target": 52200,
+      "pc": 32052
+    },
+    {
+      "side": 1,
+      "line": 5020,
+      "file": "MS0.BIN",
+      "target": 51944,
+      "pc": 31798
+    },
+    {
+      "side": 1,
+      "line": 5020,
+      "file": "MS0.BIN",
+      "target": 51944,
+      "pc": 32052
+    },
+    {
+      "side": 1,
+      "line": 5020,
+      "file": "PRAIRIE.IMA",
+      "target": 49152,
+      "pc": 31798
+    },
+    {
+      "side": 1,
+      "line": 5020,
+      "file": "PRAIRIE.IMA",
+      "target": 49152,
+      "pc": 32052
+    },
+    {
+      "side": 1,
+      "line": 5020,
+      "file": "OREGON TRAIL",
+      "target": 0,
+      "pc": 31798
+    },
+    {
+      "side": 1,
+      "line": 5020,
+      "file": "OREGON TRAIL",
+      "target": 0,
+      "pc": 32052
+    },
+    {
+      "side": 1,
+      "line": 100,
+      "file": "VAR.BIN",
+      "target": 39170,
+      "pc": 31798
+    },
+    {
+      "side": 1,
+      "line": 100,
+      "file": "VAR.BIN",
+      "target": 39170,
+      "pc": 32052
+    },
+    {
+      "side": 1,
+      "line": 100,
+      "file": "PT.BIN",
+      "target": 105,
+      "pc": 31798
+    },
+    {
+      "side": 1,
+      "line": 100,
+      "file": "PT.BIN",
+      "target": 105,
+      "pc": 32052
+    },
+    {
+      "side": 1,
+      "line": 100,
+      "file": "COMMON.LIB",
+      "target": 11735,
+      "pc": 31798
+    },
+    {
+      "side": 1,
+      "line": 100,
+      "file": "COMMON.LIB",
+      "target": 11735,
+      "pc": 32052
+    },
+    {
+      "side": 1,
+      "line": 4000,
+      "file": "OREGON.IMA",
+      "target": 37380,
+      "pc": 31798
+    },
+    {
+      "side": 1,
+      "line": 4000,
+      "file": "OREGON.IMA",
+      "target": 37380,
+      "pc": 32052
+    },
+    {
+      "side": 1,
+      "line": 1005,
+      "file": "MS1.BIN",
+      "target": 51944,
+      "pc": 31798
+    },
+    {
+      "side": 1,
+      "line": 1005,
+      "file": "MS1.BIN",
+      "target": 51944,
+      "pc": 32052
+    },
+    {
+      "side": 1,
+      "line": 3500,
+      "file": "OREGON.IMA",
+      "target": 37380,
+      "pc": 31798
+    },
+    {
+      "side": 1,
+      "line": 3500,
+      "file": "OREGON.IMA",
+      "target": 37380,
+      "pc": 32052
+    },
+    {
+      "side": 1,
+      "line": 3500,
+      "file": "RIVER.LIB",
+      "target": 11982,
+      "pc": 31798
+    },
+    {
+      "side": 1,
+      "line": 3500,
+      "file": "RIVER.LIB",
+      "target": 11982,
+      "pc": 32052
+    },
+    {
+      "side": 1,
+      "line": 3504,
+      "file": "CROSS.LIB",
+      "target": 11982,
+      "pc": 31798
+    },
+    {
+      "side": 1,
+      "line": 3504,
+      "file": "CROSS.LIB",
+      "target": 11982,
+      "pc": 32052
+    },
+    {
+      "side": 1,
+      "line": 50000,
+      "file": "RIVER.IMA",
+      "target": 37380,
+      "pc": 31798
+    },
+    {
+      "side": 1,
+      "line": 50000,
+      "file": "RIVER.IMA",
+      "target": 37380,
+      "pc": 32052
+    },
+    {
+      "side": 1,
+      "line": 1005,
+      "file": "MS2.BIN",
+      "target": 51944,
+      "pc": 31798
+    },
+    {
+      "side": 1,
+      "line": 1005,
+      "file": "MS2.BIN",
+      "target": 51944,
+      "pc": 32052
+    },
+    {
+      "side": 1,
+      "line": 3500,
+      "file": "OREGON.IMA",
+      "target": 37380,
+      "pc": 31798
+    },
+    {
+      "side": 1,
+      "line": 3500,
+      "file": "OREGON.IMA",
+      "target": 37380,
+      "pc": 32052
+    },
+    {
+      "side": 1,
+      "line": 3500,
+      "file": "RIVER.LIB",
+      "target": 11982,
+      "pc": 31798
+    },
+    {
+      "side": 1,
+      "line": 3500,
+      "file": "RIVER.LIB",
+      "target": 11982,
+      "pc": 32052
+    },
+    {
+      "side": 1,
+      "line": 3504,
+      "file": "CROSS.LIB",
+      "target": 11982,
+      "pc": 31798
+    },
+    {
+      "side": 1,
+      "line": 3504,
+      "file": "CROSS.LIB",
+      "target": 11982,
+      "pc": 32052
+    },
+    {
+      "side": 1,
+      "line": 50000,
+      "file": "RIVER.IMA",
+      "target": 37380,
+      "pc": 31798
+    },
+    {
+      "side": 1,
+      "line": 50000,
+      "file": "RIVER.IMA",
+      "target": 37380,
+      "pc": 32052
+    },
+    {
+      "side": 1,
+      "line": 11300,
+      "file": "LF.LIB",
+      "target": 11982,
+      "pc": 31798
+    },
+    {
+      "side": 1,
+      "line": 11300,
+      "file": "LF.LIB",
+      "target": 11982,
+      "pc": 32052
+    },
+    {
+      "side": 1,
+      "line": 1005,
+      "file": "MS3.BIN",
+      "target": 51944,
+      "pc": 31798
+    },
+    {
+      "side": 1,
+      "line": 1005,
+      "file": "MS3.BIN",
+      "target": 51944,
+      "pc": 32052
+    },
+    {
+      "side": 1,
+      "line": 11300,
+      "file": "LF.LIB",
+      "target": 11982,
+      "pc": 31798
+    },
+    {
+      "side": 1,
+      "line": 11300,
+      "file": "LF.LIB",
+      "target": 11982,
+      "pc": 32052
+    },
+    {
+      "side": 1,
+      "line": 1005,
+      "file": "MS4.BIN",
+      "target": 51944,
+      "pc": 31798
+    },
+    {
+      "side": 1,
+      "line": 1005,
+      "file": "MS4.BIN",
+      "target": 51944,
+      "pc": 32052
+    },
+    {
+      "side": 1,
+      "line": 600,
+      "file": "FLIP.LIB",
+      "target": 11982,
+      "pc": 31798
+    },
+    {
+      "side": 1,
+      "line": 600,
+      "file": "FLIP.LIB",
+      "target": 11982,
+      "pc": 32052
+    },
+    {
+      "side": 2,
+      "line": 50030,
+      "file": "MOUNTAINS.IMA",
+      "target": 49152,
+      "pc": 31798
+    },
+    {
+      "side": 2,
+      "line": 50030,
+      "file": "MOUNTAINS.IMA",
+      "target": 49152,
+      "pc": 32052
+    },
+    {
+      "side": 2,
+      "line": 1005,
+      "file": "MS5.BIN",
+      "target": 51944,
+      "pc": 31798
+    },
+    {
+      "side": 2,
+      "line": 1005,
+      "file": "MS5.BIN",
+      "target": 51944,
+      "pc": 32052
+    },
+    {
+      "side": 2,
+      "line": 11300,
+      "file": "LF.LIB",
+      "target": 11982,
+      "pc": 31798
+    },
+    {
+      "side": 2,
+      "line": 11300,
+      "file": "LF.LIB",
+      "target": 11982,
+      "pc": 32052
+    },
+    {
+      "side": 2,
+      "line": 1005,
+      "file": "MS6.BIN",
+      "target": 51944,
+      "pc": 31798
+    },
+    {
+      "side": 2,
+      "line": 1005,
+      "file": "MS6.BIN",
+      "target": 51944,
+      "pc": 32052
+    },
+    {
+      "side": 2,
+      "line": 1005,
+      "file": "MS7.BIN",
+      "target": 51944,
+      "pc": 31798
+    },
+    {
+      "side": 2,
+      "line": 1005,
+      "file": "MS7.BIN",
+      "target": 51944,
+      "pc": 32052
+    },
+    {
+      "side": 2,
+      "line": 1005,
+      "file": "MS9.BIN",
+      "target": 51944,
+      "pc": 31798
+    },
+    {
+      "side": 2,
+      "line": 1005,
+      "file": "MS9.BIN",
+      "target": 51944,
+      "pc": 32052
+    },
+    {
+      "side": 2,
+      "line": 3500,
+      "file": "OREGON.IMA",
+      "target": 37380,
+      "pc": 31798
+    },
+    {
+      "side": 2,
+      "line": 3500,
+      "file": "OREGON.IMA",
+      "target": 37380,
+      "pc": 32052
+    },
+    {
+      "side": 2,
+      "line": 3500,
+      "file": "RIVER.LIB",
+      "target": 11982,
+      "pc": 31798
+    },
+    {
+      "side": 2,
+      "line": 3500,
+      "file": "RIVER.LIB",
+      "target": 11982,
+      "pc": 32052
+    }
+  ],
+  "riverEntries": [
+    {
+      "side": 1,
+      "line": 3500,
+      "file": "RIVER.LIB",
+      "target": 11982,
+      "pc": 32052,
+      "entryLine": 50000,
+      "cycle": 102899092
+    },
+    {
+      "side": 1,
+      "line": 3500,
+      "file": "RIVER.LIB",
+      "target": 11982,
+      "pc": 32052,
+      "entryLine": 50000,
+      "cycle": 144973140
+    },
+    {
+      "side": 2,
+      "line": 3500,
+      "file": "RIVER.LIB",
+      "target": 11982,
+      "pc": 32052,
+      "entryLine": 50000,
+      "cycle": 342781313
+    }
+  ],
+  "firstNote": {
+    "pitch": 27,
+    "duration": 45,
+    "cycle": 71616724
+  },
+  "speakerEdges": [
+    144,
+    1365,
+    2655,
+    3876,
+    5166,
+    6389
+  ],
+  "directBoot": {
+    "romReads": [
+      [
+        15,
+        5888
+      ],
+      [
+        2,
+        5632
+      ],
+      [
+        4,
+        5376
+      ],
+      [
+        6,
+        5120
+      ],
+      [
+        8,
+        4864
+      ],
+      [
+        10,
+        4608
+      ],
+      [
+        12,
+        4352
+      ],
+      [
+        14,
+        4096
+      ],
+      [
+        1,
+        3840
+      ],
+      [
+        3,
+        3584
+      ],
+      [
+        5,
+        3328
+      ],
+      [
+        7,
+        3072
+      ],
+      [
+        9,
+        2816
+      ],
+      [
+        11,
+        2560
+      ],
+      [
+        13,
+        2304
+      ]
+    ],
+    "groups": [
+      [
+        2967,
+        2,
+        0,
+        11,
+        29696
+      ],
+      [
+        2967,
+        1,
+        5,
+        6,
+        12288
+      ],
+      [
+        2967,
+        2,
+        11,
+        11,
+        24576
+      ],
+      [
+        12636,
+        8,
+        13,
+        47,
+        53248
+      ],
+      [
+        12636,
+        5,
+        14,
+        51,
+        24576
+      ]
+    ],
+    "rwtsReads": [
+      [
+        2,
+        0,
+        32256,
+        1
+      ],
+      [
+        1,
+        15,
+        32000,
+        1
+      ],
+      [
+        1,
+        14,
+        31744,
+        1
+      ],
+      [
+        1,
+        13,
+        31488,
+        1
+      ],
+      [
+        1,
+        12,
+        31232,
+        1
+      ],
+      [
+        1,
+        11,
+        30976,
+        1
+      ],
+      [
+        1,
+        10,
+        30720,
+        1
+      ],
+      [
+        1,
+        9,
+        30464,
+        1
+      ],
+      [
+        1,
+        8,
+        30208,
+        1
+      ],
+      [
+        1,
+        7,
+        29952,
+        1
+      ],
+      [
+        1,
+        6,
+        29696,
+        1
+      ],
+      [
+        1,
+        5,
+        13568,
+        1
+      ],
+      [
+        1,
+        4,
+        13312,
+        1
+      ],
+      [
+        1,
+        3,
+        13056,
+        1
+      ],
+      [
+        1,
+        2,
+        12800,
+        1
+      ],
+      [
+        1,
+        1,
+        12544,
+        1
+      ],
+      [
+        1,
+        0,
+        12288,
+        1
+      ],
+      [
+        2,
+        11,
+        27136,
+        1
+      ],
+      [
+        2,
+        10,
+        26880,
+        1
+      ],
+      [
+        2,
+        9,
+        26624,
+        1
+      ],
+      [
+        2,
+        8,
+        26368,
+        1
+      ],
+      [
+        2,
+        7,
+        26112,
+        1
+      ],
+      [
+        2,
+        6,
+        25856,
+        1
+      ],
+      [
+        2,
+        5,
+        25600,
+        1
+      ],
+      [
+        2,
+        4,
+        25344,
+        1
+      ],
+      [
+        2,
+        3,
+        25088,
+        1
+      ],
+      [
+        2,
+        2,
+        24832,
+        1
+      ],
+      [
+        2,
+        1,
+        24576,
+        1
+      ],
+      [
+        8,
+        13,
+        65024,
+        1
+      ],
+      [
+        8,
+        12,
+        64768,
+        1
+      ],
+      [
+        8,
+        11,
+        64512,
+        1
+      ],
+      [
+        8,
+        10,
+        64256,
+        1
+      ],
+      [
+        8,
+        9,
+        64000,
+        1
+      ],
+      [
+        8,
+        8,
+        63744,
+        1
+      ],
+      [
+        8,
+        7,
+        63488,
+        1
+      ],
+      [
+        8,
+        6,
+        63232,
+        1
+      ],
+      [
+        8,
+        5,
+        62976,
+        1
+      ],
+      [
+        8,
+        4,
+        62720,
+        1
+      ],
+      [
+        8,
+        3,
+        62464,
+        1
+      ],
+      [
+        8,
+        2,
+        62208,
+        1
+      ],
+      [
+        8,
+        1,
+        61952,
+        1
+      ],
+      [
+        8,
+        0,
+        61696,
+        1
+      ],
+      [
+        7,
+        15,
+        61440,
+        1
+      ],
+      [
+        7,
+        14,
+        61184,
+        1
+      ],
+      [
+        7,
+        13,
+        60928,
+        1
+      ],
+      [
+        7,
+        12,
+        60672,
+        1
+      ],
+      [
+        7,
+        11,
+        60416,
+        1
+      ],
+      [
+        7,
+        10,
+        60160,
+        1
+      ],
+      [
+        7,
+        9,
+        59904,
+        1
+      ],
+      [
+        7,
+        8,
+        59648,
+        1
+      ],
+      [
+        7,
+        7,
+        59392,
+        1
+      ],
+      [
+        7,
+        6,
+        59136,
+        1
+      ],
+      [
+        7,
+        5,
+        58880,
+        1
+      ],
+      [
+        7,
+        4,
+        58624,
+        1
+      ],
+      [
+        7,
+        3,
+        58368,
+        1
+      ],
+      [
+        7,
+        2,
+        58112,
+        1
+      ],
+      [
+        7,
+        1,
+        57856,
+        1
+      ],
+      [
+        7,
+        0,
+        57600,
+        1
+      ],
+      [
+        6,
+        15,
+        57344,
+        1
+      ],
+      [
+        6,
+        14,
+        57088,
+        1
+      ],
+      [
+        6,
+        13,
+        56832,
+        1
+      ],
+      [
+        6,
+        12,
+        56576,
+        1
+      ],
+      [
+        6,
+        11,
+        56320,
+        1
+      ],
+      [
+        6,
+        10,
+        56064,
+        1
+      ],
+      [
+        6,
+        9,
+        55808,
+        1
+      ],
+      [
+        6,
+        8,
+        55552,
+        1
+      ],
+      [
+        6,
+        7,
+        55296,
+        1
+      ],
+      [
+        6,
+        6,
+        55040,
+        1
+      ],
+      [
+        6,
+        5,
+        54784,
+        1
+      ],
+      [
+        6,
+        4,
+        54528,
+        1
+      ],
+      [
+        6,
+        3,
+        54272,
+        1
+      ],
+      [
+        6,
+        2,
+        54016,
+        1
+      ],
+      [
+        6,
+        1,
+        53760,
+        1
+      ],
+      [
+        6,
+        0,
+        53504,
+        1
+      ],
+      [
+        5,
+        15,
+        53248,
+        1
+      ],
+      [
+        5,
+        14,
+        37376,
+        1
+      ],
+      [
+        5,
+        13,
+        37120,
+        1
+      ],
+      [
+        5,
+        12,
+        36864,
+        1
+      ],
+      [
+        5,
+        11,
+        36608,
+        1
+      ],
+      [
+        5,
+        10,
+        36352,
+        1
+      ],
+      [
+        5,
+        9,
+        36096,
+        1
+      ],
+      [
+        5,
+        8,
+        35840,
+        1
+      ],
+      [
+        5,
+        7,
+        35584,
+        1
+      ],
+      [
+        5,
+        6,
+        35328,
+        1
+      ],
+      [
+        5,
+        5,
+        35072,
+        1
+      ],
+      [
+        5,
+        4,
+        34816,
+        1
+      ],
+      [
+        5,
+        3,
+        34560,
+        1
+      ],
+      [
+        5,
+        2,
+        34304,
+        1
+      ],
+      [
+        5,
+        1,
+        34048,
+        1
+      ],
+      [
+        5,
+        0,
+        33792,
+        1
+      ],
+      [
+        4,
+        15,
+        33536,
+        1
+      ],
+      [
+        4,
+        14,
+        33280,
+        1
+      ],
+      [
+        4,
+        13,
+        33024,
+        1
+      ],
+      [
+        4,
+        12,
+        32768,
+        1
+      ],
+      [
+        4,
+        11,
+        32512,
+        1
+      ],
+      [
+        4,
+        10,
+        32256,
+        1
+      ],
+      [
+        4,
+        9,
+        32000,
+        1
+      ],
+      [
+        4,
+        8,
+        31744,
+        1
+      ],
+      [
+        4,
+        7,
+        31488,
+        1
+      ],
+      [
+        4,
+        6,
+        31232,
+        1
+      ],
+      [
+        4,
+        5,
+        30976,
+        1
+      ],
+      [
+        4,
+        4,
+        30720,
+        1
+      ],
+      [
+        4,
+        3,
+        30464,
+        1
+      ],
+      [
+        4,
+        2,
+        30208,
+        1
+      ],
+      [
+        4,
+        1,
+        29952,
+        1
+      ],
+      [
+        4,
+        0,
+        29696,
+        1
+      ],
+      [
+        3,
+        15,
+        29440,
+        1
+      ],
+      [
+        3,
+        14,
+        29184,
+        1
+      ],
+      [
+        3,
+        13,
+        28928,
+        1
+      ],
+      [
+        3,
+        12,
+        28672,
+        1
+      ],
+      [
+        3,
+        11,
+        28416,
+        1
+      ],
+      [
+        3,
+        10,
+        28160,
+        1
+      ],
+      [
+        3,
+        9,
+        27904,
+        1
+      ],
+      [
+        3,
+        8,
+        27648,
+        1
+      ],
+      [
+        3,
+        7,
+        27392,
+        1
+      ],
+      [
+        3,
+        6,
+        27136,
+        1
+      ],
+      [
+        3,
+        5,
+        26880,
+        1
+      ],
+      [
+        3,
+        4,
+        26624,
+        1
+      ],
+      [
+        3,
+        3,
+        26368,
+        1
+      ],
+      [
+        3,
+        2,
+        26112,
+        1
+      ],
+      [
+        3,
+        1,
+        25856,
+        1
+      ],
+      [
+        3,
+        0,
+        25600,
+        1
+      ],
+      [
+        2,
+        15,
+        25344,
+        1
+      ],
+      [
+        2,
+        14,
+        25088,
+        1
+      ],
+      [
+        2,
+        13,
+        24832,
+        1
+      ],
+      [
+        2,
+        12,
+        24576,
+        1
+      ]
+    ],
+    "transfers": [
+      2074,
+      2170,
+      2460,
+      29696,
+      12288,
+      24576
+    ]
+  }
+}
